@@ -1,5 +1,5 @@
 
-## General
+# General
 
 ``` asm
 virtualice <version>        ; set magic number and version
@@ -8,7 +8,7 @@ halt
 rest                        ; no operation
 ```
 
-## Stack
+# Stack
 
 ``` asm
 const.[b|w|d|q] <value>     ; push a constant (byte, word, double, quad)
@@ -22,7 +22,7 @@ clone                       ; clone the top of the stack
 clone.n <n>                 ; clone the top of the stack n times   (max 255)
 ```
 
-## Arithmetics
+# Arithmetics
 
 ``` asm
 [add|sub|mul|div].[n|i|r|c] ; nat = int in some cases
@@ -38,7 +38,7 @@ combine                     ; combine 2 floating numbers into a complex
 convert.[n2r|i2r|r2i]       ; convert-cast between types
 ```
 
-## Bitwise and Logical Operations
+# Bitwise and Logical Operations
 
 ``` asm
 mask.[b|w|d|q]              ; (byte / boolean, word, dword, qword)
@@ -50,7 +50,7 @@ nibble.s                    ; swap nibbles of a byte
 [rotate|shift].[r|l] <n>    ; shift / rotate (right, left) by n bits
 ```
 
-## Jumps and Comparisons:
+# Jumps and Comparisons:
 
 ``` asm
 jump [label]                        ; uncoditional jump
@@ -59,7 +59,7 @@ jump.[g|ge|l|le].[n|i|r]    [label] ; if condition is met
 compare.[g|ge|l|le].[n|i|r] [label] ; push result of comparison
 ```
 
-## Functions, Kernel, Lambda Calls:
+# Functions, Kernel, Lambda Calls
 
 ``` asm
 address [address]           ; push (32bit) address (of function, lable or data)
@@ -74,7 +74,7 @@ return                      ; returns a value
 return.v                    ; returns void
 ```
 
-## Global and Local Variables, Function Parameters
+# Global and Local Variables, Function Parameters
 
 ``` asm
 global.r  <index>           ; read  a global variable
@@ -87,7 +87,7 @@ param.r   <index>           ; read  a function parameter
 param.w   <index>           ; write a function parameter
 ```
 
-## Memory Load, Store, Pointers
+# Memory Load, Store, Pointers
 
 ``` asm
 load.[b|w|d|q]  [address]   ; load  a value from memory
